@@ -1,0 +1,20 @@
+Training date   : 2026-04-08T15:53:06
+N transitions   : 6908
+Train / val     : 6218 / 690
+Best epoch      : 485
+Best val loss   : 0.00003871
+Hidden dim      : 128
+Parameters      : 18,693
+
+Architecture:
+WorldModel(
+  (net): Sequential(
+    (0): Linear(in_features=7, out_features=128, bias=True)
+    (1): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=128, bias=True)
+    (4): LayerNorm((128,), eps=1e-05, elementwise_affine=True)
+    (5): ReLU()
+    (6): Linear(in_features=128, out_features=5, bias=True)
+  )
+)

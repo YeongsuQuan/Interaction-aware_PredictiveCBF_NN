@@ -1,0 +1,15 @@
+{
+  "moose_X": -274.0,
+  "moose_Y": 2.1,
+  "moose_r_a": 2.5,
+  "moose_r_b": 2.5,
+  "sv_r_a": 4.5,
+  "sv_r_b": 2.5,
+  "clf_kappa_y": 1.5,
+  "clf_kappa_psi": 1.5,
+  "qp_H_a": 1.0,
+  "qp_H_delta": 1.0,
+  "qp_p_y": 25.0,
+  "qp_p_psi": 15.0,
+  "nn_model_used": 1.0
+}
