@@ -136,11 +136,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ## Citation
 
-```bibtex
-@article{placeholder,
-  title   = {Interaction-Aware Predictive Control Barrier Functions with a Neural Network World Model},
-  author  = {},
-  journal = {},
-  year    = {2025},
-}
-```
+To be added.
