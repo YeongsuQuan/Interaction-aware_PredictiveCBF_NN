@@ -68,7 +68,7 @@ from highway_env.vehicle.behavior import IDMVehicle
 from highway_env.vehicle.controller import ControlledVehicle
 
 
-# ── NN world-model loader (module-level so env.py can be imported without torch) ──
+# ── NN world-model loader (module-level so lane_change_env.py can be imported without torch) ──
 
 def load_nn_world_model(path: str):
     """

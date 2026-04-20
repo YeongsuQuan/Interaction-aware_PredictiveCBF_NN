@@ -5,7 +5,7 @@ The baseline CBF uses an exogenous model with constant-velocity prediction.
 The proposed CBF uses a physics-based interaction-aware joint EV-SV model.
 
 Usage:
-    python run_CBF.py
+    python run_cbf_comparison.py
 
 FIXES vs original:
   1. Added sv_H_pred and sv_L_F_H collection — these are the predicted-position

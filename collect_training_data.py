@@ -7,7 +7,7 @@ Setup
 - Straight two-lane road (upper Y=+2 m, lower Y=-2 m, lane width 4 m)
 - EV starts in the upper lane.  A static obstacle sits ~15 m ahead of the EV
   in the same lane, forcing an emergency merge into the lower lane.
-- SV occupies the lower lane, running P-IDM (Predictive IDM, same as env.py
+- SV occupies the lower lane, running P-IDM (Predictive IDM, same as lane_change_env.py
   sv_idm_style="conservative") and yields to the EV when the EV's predicted
   lateral position at T_pred=1.0 s ahead is within 1.0 m of the SV lane.
 - EV prediction model: kinematic bicycle (matches highway_env _ego_step_bicycle).
@@ -55,7 +55,7 @@ R_A_OBS   = 2.0     # obstacle ellipse semi-axis (longitudinal) [m]
 R_B_OBS   = 2.0     # obstacle ellipse semi-axis (lateral)      [m]
 
 # ─── IDM / P-IDM styles (SV) ────────────────────────────────────────────────
-# Mirrors env.py IDM_PRESETS exactly.  One style is drawn at random per episode.
+# Mirrors lane_change_env.py IDM_PRESETS exactly.  One style is drawn at random per episode.
 IDM_ACC_MAX = 6.0   # hard clip bound on |IDM accel| (all styles)
 PIDM_STYLES = {
     "conservative": {

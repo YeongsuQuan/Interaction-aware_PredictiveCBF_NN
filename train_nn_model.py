@@ -3,7 +3,7 @@ train_nn_model.py
 -----------------
 Train a 2-hidden-layer MLP world model on transition data collected by
 collect_training_data.py, then save weights + normalisation stats to a
-single checkpoint that env.py can load at runtime.
+single checkpoint that lane_change_env.py can load at runtime.
 
 Data format (training_data/transitions.npz):
     z      : (N, 5)  relative state  [ΔX, ΔY, ψ_e, v_e, v_s]
@@ -48,7 +48,7 @@ VAL_SPLIT   = 0.10
 SEED        = 42
 
 
-# ── Model definition (must match load_nn_world_model in env.py) ──────────────
+# ── Model definition (must match load_nn_world_model in lane_change_env.py) ──────────────
 class NNWorldModel(nn.Module):
     """Two-hidden-layer MLP with LayerNorm — safe for batch_size=1 at inference."""
     def __init__(self, input_dim: int = 7, hidden: int = 128, output_dim: int = 5):

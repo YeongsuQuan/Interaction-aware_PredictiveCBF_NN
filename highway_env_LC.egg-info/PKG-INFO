@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: highway_env_LC
-Version: 0.0.1
-Requires-Dist: highway-env>=1.10.0
-Dynamic: requires-dist

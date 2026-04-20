@@ -4,5 +4,5 @@ from gymnasium.envs.registration import register
 # Use config={"cbf_type": "proposed"} or "baseline" to select controller
 register(
     id="highway-env-lc-test-v0",
-    entry_point="highway_env_LC.envs.env:LaneChangeTestEnv",
+    entry_point="highway_env_LC.envs.lane_change_env:LaneChangeTestEnv",
 )
